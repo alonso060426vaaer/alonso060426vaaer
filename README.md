@@ -7,6 +7,18 @@ WhatsApp.
 
 **[Ver qué hacen los sistemas de la clínica y cómo se integran →](https://alonso060426vaaer.github.io/sistemas-clinica/)**
 
+### Para verlos en línea
+
+| Sistema | Enlace | Qué vas a ver |
+|---|---|---|
+| Sistema clínico ILVANA | [ilvana-portafolio-f43m.vercel.app](https://ilvana-portafolio-f43m.vercel.app) | Recorrido en video y capturas en PC, tablet y teléfono de un sistema clínico completo: recepción, consulta, consentimientos con firma, caja y almacén. Copia con marca y datos ficticios. |
+| Asistencia docente con QR | [asistencia-docente-nube.vercel.app](https://asistencia-docente-nube.vercel.app) | El sistema de mi tesis en producción. Entrar pide una cuenta del colegio; el código está en [asistencia-docente-qr](https://github.com/alonso060426vaaer/asistencia-docente-qr). |
+| Catálogo SANTÉ | [catalogo-sante-ewyy.vercel.app](https://catalogo-sante-ewyy.vercel.app) | Tienda en línea de uniformes para personal de salud. |
+| Sistemas de la clínica | [alonso060426vaaer.github.io/sistemas-clinica](https://alonso060426vaaer.github.io/sistemas-clinica/) | Qué hace cada sistema y con qué se conecta (Odoo, NubeFacT, WhatsApp). |
+
+Los sistemas reales de la clínica manejan datos de pacientes y no tienen acceso público; con gusto los muestro
+en una videollamada.
+
 ### Proyectos
 
 | Proyecto | Qué es | Tecnología |
